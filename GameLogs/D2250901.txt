@@ -1,0 +1,210 @@
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 12:35:04.616
+---------------------------------------------------------------
+12:35:04.616  ------------------------------------------------------
+12:35:04.616  2025-09-01 12:35:04
+12:35:04.616  Diablo II running under Windows .Net (Version 6.002)
+12:35:04.616  Vendor:  Intel
+12:35:04.616  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+12:35:04.634  Speed: Approx. 1995 MHz
+12:35:04.634  Total Physical Memory: 2048.00MB
+12:35:04.634  Application Path: Z:\home\yang\Games\Diablo II
+12:35:04.641  Local IP: 192.168.101.100
+12:35:04.641  Computer name: ARCHLINUX
+12:35:04.641  ------------------------------------------------------
+12:35:04.641  
+12:35:04.642  imagehlp.dll loaded for better stack crawls.
+12:35:04.691  Detecting boards which support Direct3D...
+12:35:05.000  	Checking capabilities of NVIDIA GeForce GTX 1050...
+12:35:05.000  		VendorID = 0x000010de, DeviceID = 0x00001c81
+12:35:09.079  ***** DirectDraw error: DirectDrawEnumerate - DDERR_INVALIDPARAMS (0x80070057)
+12:35:09.079  Destroyed D3D window.
+12:35:09.079  Found no valid Direct3D devices to use!
+12:35:09.079  
+12:35:09.079  
+12:35:09.079  ------------------------------------------------------
+12:35:09.079  PROGRAM:       Diablo II v1.14
+12:35:09.079  COMPUTER NAME: ARCHLINUX
+12:35:09.079  USER NAME:     yang
+12:35:09.079  TIME:          2025-09-01 12:35:09.079
+12:35:09.079  
+Error 1: Diablo II is unable to proceed.  Unsupported graphics mode.
+---finished error callback---
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 12:36:06.749
+---------------------------------------------------------------
+12:36:06.749  ------------------------------------------------------
+12:36:06.749  2025-09-01 12:36:06
+12:36:06.749  Diablo II running under Windows .Net (Version 6.002)
+12:36:06.749  Vendor:  Intel
+12:36:06.749  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+12:36:06.766  Speed: Approx. 1995 MHz
+12:36:06.766  Total Physical Memory: 2048.00MB
+12:36:06.766  Application Path: Z:\home\yang\Games\Diablo II
+12:36:06.775  Local IP: 192.168.101.100
+12:36:06.775  Computer name: ARCHLINUX
+12:36:06.775  ------------------------------------------------------
+12:36:06.775  
+12:36:06.777  imagehlp.dll loaded for better stack crawls.
+12:36:06.846  Detecting boards which support Direct3D...
+12:36:07.372  	Checking capabilities of NVIDIA GeForce GTX 1050...
+12:36:07.372  		VendorID = 0x000010de, DeviceID = 0x00001c81
+12:36:07.414  		Couldn't find any valid display modes.
+12:36:07.437  Destroyed D3D window.
+12:36:07.437  Found no valid Direct3D devices to use!
+12:36:07.437  
+12:36:07.437  
+12:36:07.437  ------------------------------------------------------
+12:36:07.437  PROGRAM:       Diablo II v1.14
+12:36:07.437  COMPUTER NAME: ARCHLINUX
+12:36:07.437  USER NAME:     yang
+12:36:07.437  TIME:          2025-09-01 12:36:07.437
+12:36:07.437  
+Error 1: Diablo II is unable to proceed.  Unsupported graphics mode.
+---finished error callback---
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 12:36:19.266
+---------------------------------------------------------------
+12:36:19.266  ------------------------------------------------------
+12:36:19.266  2025-09-01 12:36:19
+12:36:19.266  Diablo II running under Windows .Net (Version 6.002)
+12:36:19.266  Vendor:  Intel
+12:36:19.266  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+12:36:19.284  Speed: Approx. 1995 MHz
+12:36:19.284  Total Physical Memory: 2048.00MB
+12:36:19.284  Application Path: Z:\home\yang\Games\Diablo II
+12:36:19.291  Local IP: 192.168.101.100
+12:36:19.292  Computer name: ARCHLINUX
+12:36:19.292  ------------------------------------------------------
+12:36:19.292  
+12:36:19.293  imagehlp.dll loaded for better stack crawls.
+12:36:19.350  Detecting boards which support Direct3D...
+12:36:19.771  	Checking capabilities of NVIDIA GeForce GTX 1050...
+12:36:19.771  		VendorID = 0x000010de, DeviceID = 0x00001c81
+12:36:19.813  		Couldn't find any valid display modes.
+12:36:19.835  Destroyed D3D window.
+12:36:19.835  Found no valid Direct3D devices to use!
+12:36:19.835  
+12:36:19.835  
+12:36:19.835  ------------------------------------------------------
+12:36:19.835  PROGRAM:       Diablo II v1.14
+12:36:19.835  COMPUTER NAME: ARCHLINUX
+12:36:19.835  USER NAME:     yang
+12:36:19.835  TIME:          2025-09-01 12:36:19.835
+12:36:19.835  
+Error 1: Diablo II is unable to proceed.  Unsupported graphics mode.
+---finished error callback---
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 12:41:01.030
+---------------------------------------------------------------
+12:41:01.030  ------------------------------------------------------
+12:41:01.030  2025-09-01 12:41:01
+12:41:01.030  Diablo II running under Windows .Net (Version 6.002)
+12:41:01.030  Vendor:  Intel
+12:41:01.030  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+12:41:01.047  Speed: Approx. 1995 MHz
+12:41:01.047  Total Physical Memory: 2048.00MB
+12:41:01.047  Application Path: Z:\home\yang\Games\Diablo II
+12:41:01.054  Local IP: 192.168.101.100
+12:41:01.054  Computer name: ARCHLINUX
+12:41:01.054  ------------------------------------------------------
+12:41:01.054  
+12:41:01.056  imagehlp.dll loaded for better stack crawls.
+12:41:01.111  Detecting boards which support Direct3D...
+12:41:01.393  	Checking capabilities of NVIDIA GeForce GTX 1050...
+12:41:01.393  		VendorID = 0x000010de, DeviceID = 0x00001c81
+12:41:03.049  		Supports 32 bit cutscenes.
+12:41:03.050  		Supports non-power of two textures.
+12:41:03.050  		Video Memory Total= 2046.169 MB, Free= 2042.507 MB
+12:41:03.050  		Texture Memory Total= 2046.169 MB, Free= 2042.507 MB
+12:41:03.050  			Local Total= 2046.169 MB, Free= 2042.507 MB
+12:41:03.050  			Does not support texturing from AGP memory.
+12:41:03.050  		Supports 1555 textures.
+12:41:03.050  		Passed requirements for Diablo II.
+12:41:03.900  Destroyed D3D window.
+12:41:05.086  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+12:41:05.130  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 13:21:38.268
+---------------------------------------------------------------
+13:21:38.268  ------------------------------------------------------
+13:21:38.268  2025-09-01 13:21:38
+13:21:38.268  Diablo II running under Windows .Net (Version 6.002)
+13:21:38.268  Vendor:  Intel
+13:21:38.268  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+13:21:38.286  Speed: Approx. 1995 MHz
+13:21:38.286  Total Physical Memory: 2048.00MB
+13:21:38.286  Application Path: Z:\home\yang\Games\Diablo II
+13:21:38.310  Local IP: 192.168.101.100
+13:21:38.310  Computer name: ARCHLINUX
+13:21:38.310  ------------------------------------------------------
+13:21:38.310  
+13:21:38.321  imagehlp.dll loaded for better stack crawls.
+13:21:39.418  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+13:21:39.470  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 13:28:31.721
+---------------------------------------------------------------
+13:28:31.721  ------------------------------------------------------
+13:28:31.721  2025-09-01 13:28:31
+13:28:31.721  Diablo II running under Windows .Net (Version 6.002)
+13:28:31.721  Vendor:  Intel
+13:28:31.721  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+13:28:31.739  Speed: Approx. 1995 MHz
+13:28:31.739  Total Physical Memory: 2048.00MB
+13:28:31.739  Application Path: Z:\home\yang\Games\Diablo II
+13:28:31.748  Local IP: 192.168.101.100
+13:28:31.748  Computer name: ARCHLINUX
+13:28:31.748  ------------------------------------------------------
+13:28:31.748  
+13:28:31.750  imagehlp.dll loaded for better stack crawls.
+13:28:31.817  Detecting boards which support Direct3D...
+13:28:32.226  	Checking capabilities of NVIDIA GeForce GTX 1050...
+13:28:32.226  		VendorID = 0x000010de, DeviceID = 0x00001c81
+13:28:32.390  		Supports 32 bit cutscenes.
+13:28:32.412  		Supports non-power of two textures.
+13:28:32.412  		Video Memory Total= 2039.211 MB, Free= 2021.633 MB
+13:28:32.412  		Texture Memory Total= 2039.211 MB, Free= 2021.633 MB
+13:28:32.412  			Local Total= 2039.211 MB, Free= 2021.633 MB
+13:28:32.412  			Does not support texturing from AGP memory.
+13:28:32.412  		Supports 1555 textures.
+13:28:32.412  		Passed requirements for Diablo II.
+13:28:32.440  Destroyed D3D window.
+13:28:32.802  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+13:28:32.861  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 13:30:15.069
+---------------------------------------------------------------
+13:30:15.069  ------------------------------------------------------
+13:30:15.069  2025-09-01 13:30:15
+13:30:15.069  Diablo II running under Windows .Net (Version 6.002)
+13:30:15.069  Vendor:  Intel
+13:30:15.069  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+13:30:15.079  Speed: Approx. 1995 MHz
+13:30:15.079  Total Physical Memory: 4096.00MB
+13:30:15.079  Application Path: X:\Games\Diablo II
+13:30:15.088  Local IP: 192.168.101.100
+13:30:15.088  Computer name: ARCHLINUX
+13:30:15.088  ------------------------------------------------------
+13:30:15.088  
+13:30:15.089  imagehlp.dll loaded for better stack crawls.
+13:30:15.932  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+13:30:15.989  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+---------------------------------------------------------------
+ARCHLINUX Realm startup at 2025-09-01 13:50:55.787
+---------------------------------------------------------------
+13:50:55.787  ------------------------------------------------------
+13:50:55.787  2025-09-01 13:50:55
+13:50:55.787  Diablo II running under Windows .Net (Version 6.002)
+13:50:55.787  Vendor:  Intel
+13:50:55.787  Version: Pentium III (no brand) (Type 0, Family 6, Model D, Stepping 7, Brand 0)
+13:50:55.797  Speed: Approx. 1995 MHz
+13:50:55.797  Total Physical Memory: 4096.00MB
+13:50:55.797  Application Path: X:\Games\Diablo II
+13:50:55.804  Local IP: 192.168.101.100
+13:50:55.804  Computer name: ARCHLINUX
+13:50:55.804  ------------------------------------------------------
+13:50:55.804  
+13:50:55.806  imagehlp.dll loaded for better stack crawls.
+13:50:56.556  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
+13:50:56.618  ........DirectSound progress: 0 buffers available is less than min needed 16 buffers for 3d sound
